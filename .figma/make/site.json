@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Gestiona catálogos, préstamos, usuarios e inventarios en bibliotecas escolares de Bosa, con herramientas para agilizar la circulación y el control de colecciones.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
